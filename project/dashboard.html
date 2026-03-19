@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body onload="checkAuth(); loadTheme();">
+
+<div class="sidebar">
+<h2>AivorX</h2>
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="schedule.html">Calendar</a></li>
+<li><a href="files.html">Files</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="#" onclick="toggleTheme()">Theme</a></li>
+<li><a href="#" onclick="logout()">Logout</a></li>
+</ul>
+</div>
+
+<div class="main">
+<h1>Dashboard</h1>
+
+<div class="cards">
+<div class="card">Projects<br><b>20</b></div>
+<div class="card">Tasks<br><b>50</b></div>
+<div class="card">Users<br><b>18</b></div>
+</div>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script>
+new Chart(document.getElementById('chart'), {
+type:'line',
+data:{
+labels:['Jan','Feb','Mar','Apr'],
+datasets:[{label:'Growth',data:[10,25,18,30]}]
+}
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

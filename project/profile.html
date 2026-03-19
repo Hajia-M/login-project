@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkAuth()">
+
+<div class="sidebar">
+<h2>AivorX</h2>
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="schedule.html">Calendar</a></li>
+<li><a href="files.html">Files</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="#" onclick="logout()">Logout</a></li>
+</ul>
+</div>
+
+<div class="main">
+<h1>Profile</h1>
+
+<input type="file" onchange="previewImage(event)">
+<br><br>
+<img id="preview" width="120">
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
